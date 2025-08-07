@@ -6,7 +6,7 @@ Watch the build video ↓
 
 I couldn’t find a keypad that had the features I wanted and worked with Home Assistant, so I built one myself with ESPHome. In this video, I walk you through prototyping, designing, and building a dedicated smart home device from scratch.
 
-Build instructions → (coming soon)
+Build instructions → [Instructables](https://www.instructables.com/ESPHome-Fingerprint-Keypad/)
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
